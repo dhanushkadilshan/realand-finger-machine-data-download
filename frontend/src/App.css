@@ -1,0 +1,161 @@
+:root {
+  color: #1c2420;
+  background: #f3f1ea;
+  font-family: "Segoe UI", Candara, sans-serif;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.page {
+  width: min(720px, calc(100% - 32px));
+  margin: 40px auto 64px;
+}
+
+.mast h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.03em;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #1f4d3a;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.lede {
+  margin: 10px 0 0;
+  max-width: 46rem;
+  color: #4d5a53;
+}
+
+.panel {
+  margin-top: 22px;
+  padding: 20px;
+  background: #fffdf8;
+  border: 1px solid #ddd6c8;
+  border-radius: 14px;
+}
+
+.panel h2 {
+  margin: 0 0 14px;
+  font-size: 1.05rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  font-weight: 650;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 10px 12px;
+  color: #1c2420;
+  background: #fff;
+  border: 1px solid #cfc6b6;
+  border-radius: 8px;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: 2px solid #1f4d3a;
+  border-color: #1f4d3a;
+}
+
+.meta {
+  margin: 10px 0 0;
+  color: #5c6b63;
+  font-size: 0.9rem;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1.2fr 0.7fr 0.8fr 0.8fr;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+button {
+  padding: 10px 16px;
+  color: #fff;
+  background: #1f4d3a;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #173c2d;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+button.ghost {
+  color: #1f4d3a;
+  background: transparent;
+  border: 1px solid #1f4d3a;
+}
+
+.status {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-radius: 8px;
+}
+
+.status.ok {
+  color: #14532d;
+  background: #e5f4ea;
+}
+
+.status.error {
+  color: #7f1d1d;
+  background: #fde8e8;
+}
+
+.status.busy {
+  color: #1e3a5f;
+  background: #e7f0fa;
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .grid,
+  .actions {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+  }
+}
